@@ -27,5 +27,10 @@
   <label> &nbsp; </label>
   <input type="submit" value="Join Now">
 </form>
+<p>
+  <a href="https://ch12-or0k.onrender.com/" target="_blank">
+    Visit SQL Gateway
+  </a>
+</p>
 </body>
 </html>
